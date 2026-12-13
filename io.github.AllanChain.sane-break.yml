@@ -48,8 +48,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/AllanChain/sane-break.git
-        commit: 7bb3548cadf70e93166c7ecda0e2e873315966d7
-        tag: v0.10.7
+        commit: b0abe022fa39f3bf2400342262fa2890ce23d773
+        tag: v0.10.8
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
